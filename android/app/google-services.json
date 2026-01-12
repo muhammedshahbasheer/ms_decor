@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441025241254",
+    "project_id": "zawiya-afa12",
+    "storage_bucket": "zawiya-afa12.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441025241254:android:c2fe33390d7d1005b81467",
+        "android_client_info": {
+          "package_name": "com.example.zawiya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb4Kw7jr3o7fu-sEQERSzF0k1BGfLaBYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
